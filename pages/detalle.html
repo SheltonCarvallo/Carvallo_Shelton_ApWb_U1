@@ -70,7 +70,8 @@
               $("#poster").attr("src", "../img/" + peli.imagen);
               $("#sinopsis").text(peli.sinopsis);
               $("#trailer").attr("src", peli.trailer);
-              $("#genero").text(peli.genero);
+              // peli.generos es un arreglo → .join(", ") lo convierte en texto
+              $("#genero").text(peli.generos.join(", "));
             } else {
               mostrarError();
             }

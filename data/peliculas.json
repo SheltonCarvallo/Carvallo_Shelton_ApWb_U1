@@ -2,25 +2,105 @@
   {
     "id": 1,
     "titulo": "Dune",
+    "generos": ["Ciencia Ficción", "Aventura", "Drama"],
     "imagen": "dune.jpg",
-    "genero": "Aventura",
-    "sinopsis": "Un joven emprende una misión para salvar su mundo.",
-    "trailer": "https://www.youtube.com/embed/mSY_NbSmaUI"
+    "sinopsis": "Paul Atreides, un joven brillante nacido con un gran destino más allá de su comprensión, debe viajar al planeta más peligroso del universo para asegurar el futuro de su familia y de su pueblo. Mientras fuerzas malvadas luchan por el control del recurso más valioso del cosmos, solo quien supere el miedo podrá sobrevivir. Una épica aventura que combina política, religión, ecología y poderes sobrenaturales en un universo construido con extraordinaria profundidad narrativa.",
+    "trailer": "https://www.youtube.com/embed/mSY_NbSmaUI",
+    "estreno": "2026-04-10",
+    "precios": {
+      "estreno": 6.50,
+      "normal": 4.00
+    }
   },
   {
     "id": 2,
-    "titulo": "50 primeras citas",
+    "titulo": "50 Primeras Citas",
+    "generos": ["Comedia", "Romance"],
     "imagen": "50-primeras-citas.jpg",
-    "genero": "Comedia",
-    "sinopsis": "Henry se enamora de Lucy, una mujer con pérdida de memoria a corto plazo.",
-    "trailer": "https://www.youtube.com/embed/17KJk3ErIx0"
+    "sinopsis": "Henry Falls es un veterinario marino en Hawaii famoso por conquistar turistas sin comprometerse. Todo cambia cuando conoce a Lucy Whitmore, una joven alegre de quien se enamora perdidamente. El problema es que Lucy sufre de amnesia a corto plazo causada por un accidente, haciendo que cada mañana olvide completamente el día anterior. Henry deberá conquistarla de nuevo cada día, inventando planes creativos para demostrar que el amor verdadero puede superar cualquier obstáculo.",
+    "trailer": "https://www.youtube.com/embed/17KJk3ErIx0",
+    "estreno": "2025-12-15",
+    "precios": {
+      "estreno": 6.50,
+      "normal": 4.00
+    }
   },
   {
     "id": 3,
-    "titulo": "Batman Caballero de la Noche",
+    "titulo": "Batman: El Caballero de la Noche",
+    "generos": ["Acción", "Crimen", "Drama"],
     "imagen": "batman-caballero-de-la-noche.webp",
-    "genero": "Acción",
-    "sinopsis": "La película comienza con el violento robo de uno de los bancos de la mafia por una banda de payasos.",
-    "trailer": "https://www.youtube.com/embed/dzQtWkpc2-c"
+    "sinopsis": "Gotham City está bajo la amenaza del Joker, un criminal caótico que desata el terror en la ciudad. Batman, junto al Comisionado Gordon y el fiscal Harvey Dent, lucha para erradicar el crimen organizado. Sin embargo, el Joker tiene planes mucho más oscuros: quiere demostrar que cualquier persona puede caer en la oscuridad. La película explora los límites morales de un héroe que debe decidir hasta dónde puede llegar para proteger a los inocentes de una ciudad al borde del caos total.",
+    "trailer": "https://www.youtube.com/embed/dzQtWkpc2-c",
+    "estreno": "2025-10-05",
+    "precios": {
+      "estreno": 6.50,
+      "normal": 4.00
+    }
+  },
+  {
+    "id": 4,
+    "titulo": "Interstellar",
+    "generos": ["Ciencia Ficción", "Drama", "Aventura"],
+    "imagen": "interstellar.webp",
+    "sinopsis": "En un futuro no muy lejano, la Tierra se agota y la humanidad está al borde de la extinción por el avance del polvo y las plagas. Un grupo de astronautas liderado por el ex piloto Cooper viaja a través de un agujero de gusano cerca de Saturno para encontrar un nuevo planeta habitable. El viaje los lleva a explorar mundos inimaginables cerca de un gigantesco agujero negro llamado Gargantúa, desafiando las leyes del tiempo y el espacio en una misión para salvar a toda la humanidad.",
+    "trailer": "https://www.youtube.com/embed/zSWdZVtXT7E",
+    "estreno": "2025-08-20",
+    "precios": {
+      "estreno": 6.50,
+      "normal": 4.00
+    }
+  },
+  {
+    "id": 5,
+    "titulo": "El Padrino",
+    "generos": ["Crimen", "Drama"],
+    "imagen": "Elpadrino.webp",
+    "sinopsis": "Vito Corleone es el respetado y temido patriarca de una de las familias mafiosas más poderosas de Nueva York durante los años cuarenta. Cuando se niega a apoyar el negocio de las drogas de un rival, sufre un atentado que lo deja gravemente herido. Su hijo menor Michael, que siempre quiso alejarse de los negocios familiares, se ve obligado a tomar el control de la familia. Una obra maestra que explora la lealtad, el poder, la corrupción y los lazos inquebrantables de la sangre en el crimen organizado.",
+    "trailer": "https://www.youtube.com/embed/sY1S34973zA",
+    "estreno": "2025-06-10",
+    "precios": {
+      "estreno": 6.50,
+      "normal": 4.00
+    }
+  },
+  {
+    "id": 6,
+    "titulo": "Titanic",
+    "generos": ["Romance", "Drama", "Historia"],
+    "imagen": "Titanic.webp",
+    "sinopsis": "En abril de 1912, el lujoso transatlántico RMS Titanic zarpa en su viaje inaugural de Southampton a Nueva York, considerado insumergible por sus constructores. A bordo, Jack Dawson, un joven artista sin fortuna, y Rose DeWitt Bukater, una aristócrata prometida con un hombre que no ama, se enamoran apasionadamente. Su romance desafía las rígidas barreras de clase social. Cuando el barco choca con un iceberg en el Atlántico Norte, su amor se pone a prueba en una de las mayores tragedias marítimas de la historia.",
+    "trailer": "https://www.youtube.com/embed/CHekzSiZjrY",
+    "estreno": "2026-01-25",
+    "precios": {
+      "estreno": 6.50,
+      "normal": 4.00
+    }
+  },
+  {
+    "id": 7,
+    "titulo": "Avengers: Endgame",
+    "generos": ["Acción", "Ciencia Ficción", "Aventura"],
+    "imagen": "avengers-endgame.webp",
+    "sinopsis": "Tras el devastador chasquido de Thanos que eliminó a la mitad de todos los seres vivos del universo, los Vengadores supervivientes deben reunirse una última vez para deshacer el daño causado. Gracias al viaje en el tiempo cuántico, el grupo emprende una misión desesperada para recuperar las Gemas del Infinito del pasado. Una épica conclusión del Universo Cinematográfico Marvel que pone a prueba la valentía, la amistad y el sacrificio en una batalla final que cambia todo para siempre.",
+    "trailer": "https://www.youtube.com/embed/TcMBFSGVi1c",
+    "estreno": "2026-03-20",
+    "precios": {
+      "estreno": 6.50,
+      "normal": 4.00
+    }
+  },
+  {
+    "id": 8,
+    "titulo": "Spider-Man: No Way Home",
+    "generos": ["Acción", "Aventura", "Ciencia Ficción"],
+    "imagen": "spider-no-way-home.webp",
+    "sinopsis": "Peter Parker, tras ser revelada su identidad como Spider-Man al mundo entero, le pide al Doctor Strange un hechizo para que todos olviden que él es el héroe enmascarado. El hechizo sale terriblemente mal y rompe el multiverso, abriendo portales que traen villanos de otras dimensiones a su mundo. Enfrentando enemigos con poderes extraordinarios, Peter debe decidir entre enviarlos de regreso a sus universos o arriesgarlo todo para curarlos y salvarles la vida.",
+    "trailer": "https://www.youtube.com/embed/JfVOs4VSpmA",
+    "estreno": "2026-04-05",
+    "precios": {
+      "estreno": 6.50,
+      "normal": 4.00
+    }
   }
 ]
