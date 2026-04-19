@@ -14,18 +14,19 @@
       <div class="text-center mb-4">
         <h2 id="titulo" class="mb-3"></h2>
 
-        <!-- Componente: Alerta informativa -->
+        <div id="badge-estado" class="mb-2"></div>
+
+        <p id="precio-actual" class="fs-5 fw-bold text-success"></p>
+
         <div class="alert alert-info" role="alert">
           ¡Disfruta del tráiler oficial y conoce más sobre esta película!
         </div>
 
-        <!-- Tráiler embebido -->
         <div class="ratio ratio-16x9 mb-4">
           <iframe id="trailer" src="" allowfullscreen></iframe>
         </div>
       </div>
 
-      <!-- Tarjeta con sinopsis e imagen -->
       <div class="card mb-4">
         <div class="row g-0">
           <div class="col-md-4">
@@ -56,6 +57,14 @@
     <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
     <script>
       $(function () {
+
+        function esEstreno(fechaEstreno) {
+          var hoy = new Date();
+          var fechaPeli = new Date(fechaEstreno);
+          var diferenciaDias = (hoy - fechaPeli) / (1000 * 60 * 60 * 24);
+          return diferenciaDias <= 30;
+        }
+
         const urlParams = new URLSearchParams(window.location.search);
         const id = urlParams.get("id");
 
@@ -64,14 +73,37 @@
           method: "GET",
           dataType: "json",
           success: function (peliculas) {
+
+
             const peli = peliculas.find((p) => p.id == id);
+
             if (peli) {
               $("#titulo").text(peli.titulo);
+
               $("#poster").attr("src", "../img/" + peli.imagen);
               $("#sinopsis").text(peli.sinopsis);
               $("#trailer").attr("src", peli.trailer);
-              // peli.generos es un arreglo → .join(", ") lo convierte en texto
+
               $("#genero").text(peli.generos.join(", "));
+
+              var nuevo = esEstreno(peli.estreno);
+              var precio = nuevo ? peli.precios.estreno : peli.precios.normal;
+
+              if (nuevo) {
+                $("#badge-estado").html(
+                  '<span class="badge bg-warning text-dark fs-6">🎬 ESTRENO</span>' +
+                  '<div class="alert alert-warning mt-2" role="alert">' +
+                  '¡Esta película acaba de estrenarse! Precio especial de estreno.' +
+                  '</div>'
+                );
+              } else {
+                $("#badge-estado").html(
+                  '<span class="badge bg-secondary fs-6">🎞️ En cartelera regular</span>'
+                );
+              }
+
+              $("#precio-actual").text("Precio de entrada: $" + precio.toFixed(2));
+
             } else {
               mostrarError();
             }

@@ -37,15 +37,30 @@ $(document).ready(function () {
                   ${badgeHtml}
                   <p class="mt-2 mb-2 fw-bold">Precio: $${precio.toFixed(2)}</p>
                   <a href="pages/detalle.html?id=${peli.id}" class="btn btn-primary btn-sm">Ver más</a>
+                  <button class="btn btn-danger btn-sm ver-trailer"
+                          data-trailer="${peli.trailer}"
+                          data-titulo="${peli.titulo}"
+                          data-bs-toggle="modal"
+                          data-bs-target="#modalTrailer">
+                     Ver tráiler
+                  </button>
                 </div>
               </div>
             </div>
           </div>`;
       });
-      $("#lista-peliculas").html(html);
+
+      setTimeout(function () {
+
+        $("#spinner-carga").hide();
+
+        $("#lista-peliculas").html(html);
+
+      }, 4000); // 4 seg
     },
 
     error: function () {
+      $("#spinner-carga").hide();
       $("#lista-peliculas").html(`
         <div class="col-12">
           <div class="alert alert-danger text-center">
@@ -54,6 +69,21 @@ $(document).ready(function () {
         </div>
       `);
     }
+  });
+
+  $(document).on("click", ".ver-trailer", function () {
+
+    var url    = $(this).data("trailer");
+    var titulo = $(this).data("titulo");
+
+    // Poner el título y la URL del tráiler en el modal
+    $("#modalTrailerTitulo").text(titulo);
+    $("#iframeTrailer").attr("src", url);
+  });
+
+  // EVENTO: cuando el modal se cierra
+  $("#modalTrailer").on("hidden.bs.modal", function () {
+    $("#iframeTrailer").attr("src", "");
   });
 
 });
